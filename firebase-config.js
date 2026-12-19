@@ -1,9 +1,10 @@
-// Replace this object with the Firebase WEB app configuration (not a service account key).
-// Include databaseURL, copied from the Realtime Database Data tab.
+
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT",
-  databaseURL: "https://shanthi-christmas-gifts-default-rtdb.firebaseio.com/",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyAGSX_3gfRVVq4Q6QRa2Y4WBOvL6hyyW78",
+  authDomain: "shanthi-christmas-gifts.firebaseapp.com",
+  projectId: "shanthi-christmas-gifts",
+  storageBucket: "shanthi-christmas-gifts.firebasestorage.app",
+  messagingSenderId: "294413601636",
+  appId: "1:294413601636:web:f429d714e510a6c84bc871",
+  databaseURL: "https://shanthi-christmas-gifts-default-rtdb.firebaseio.com/"
 };
